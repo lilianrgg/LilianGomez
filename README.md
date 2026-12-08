@@ -1,2 +1,2 @@
-# portafolioLilianGomez.github.io
+# LilianGomez.github.io
 Portafolio Personal
